@@ -348,3 +348,4 @@ This repository tracks my daily learning automatically.
 - Day 339: Practiced DSA / C++ / revision
 - Day 340: Practiced DSA / C++ / revision
 - Day 342: Practiced DSA / C++ / revision
+- Day 343: Practiced DSA / C++ / revision
